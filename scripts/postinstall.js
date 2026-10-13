@@ -78,8 +78,8 @@ function planSteps(root, env = process.env) {
   const steps = [];
   if (fs.existsSync(path.join(root, 'dashboard'))) {
     steps.push({
-      name: 'dashboard dependencies (npm ci)',
-      command: 'npm ci',
+      name: 'dashboard dependencies (bun i)',
+      command: 'bun run build',
       options: { stdio: 'inherit', shell: true, cwd: path.join(root, 'dashboard'), env: cleanEnv },
     });
   }
